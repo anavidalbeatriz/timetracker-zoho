@@ -2,6 +2,8 @@
 
 Local dashboard for Zoho-style `Timelogs.csv`: date filters, pie charts by project and work item, and CSV upload to append rows.
 
+> **Sample data:** the `Timelogs.csv` in this repository is **synthetic**. Client names, projects, employee id and email are placeholders — no real timesheet is published.
+
 ## Quick start
 
 See [Development](#development) below.
@@ -36,3 +38,7 @@ Open the Vite URL (usually `http://127.0.0.1:5173`). API requests to `/api` are 
 ```bash
 poetry run pytest
 ```
+
+## License
+
+[MIT](LICENSE)
